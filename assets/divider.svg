@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 12" width="840" height="12" fill="none" shape-rendering="crispEdges">
+  <style>
+    @keyframes xpSlide { 0% { transform: translateX(-160px); } 100% { transform: translateX(860px); } }
+    .xp-pulse { animation: xpSlide 3.4s linear infinite; }
+  </style>
+  <rect x="0" y="4" width="840" height="4" fill="#2a1a17"/>
+  <g clip-path="inset(4px 0 4px 0)">
+    <g class="xp-pulse">
+      <rect x="0" y="4" width="32" height="4" fill="#a3453d"/>
+      <rect x="32" y="4" width="64" height="4" fill="#f1e3d8"/>
+      <rect x="96" y="4" width="32" height="4" fill="#9a9a9a"/>
+      <rect x="128" y="4" width="32" height="4" fill="#a3453d"/>
+    </g>
+  </g>
+</svg>
